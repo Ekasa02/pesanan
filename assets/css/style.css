@@ -1,0 +1,248 @@
+/* ==========================
+   GLOBAL
+========================== */
+
+body {
+    background: #f4f6f9;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+    font-weight: bold;
+}
+
+/* ==========================
+   CARD
+========================== */
+
+.card {
+    border: none;
+    border-radius: 12px;
+}
+
+.card-header {
+    font-weight: bold;
+}
+
+/* ==========================
+   TABLE
+========================== */
+
+.table {
+    background: white;
+}
+
+.table thead {
+    background: #0d6efd;
+    color: white;
+}
+
+.table th {
+    vertical-align: middle;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+/* ==========================
+   STATUS BADGE
+========================== */
+
+.status-aman {
+    color: white;
+    background: #198754;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.status-menipis {
+    color: white;
+    background: #fd7e14;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.status-kosong {
+    color: white;
+    background: #dc3545;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* ==========================
+   TOOLTIP CATATAN
+========================== */
+
+.tooltip-note {
+    cursor: pointer;
+    position: relative;
+}
+
+.tooltip-note:hover::after {
+    content: attr(data-note);
+    position: absolute;
+    left: 0;
+    top: 30px;
+    min-width: 220px;
+    background: #212529;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    z-index: 999;
+    font-size: 12px;
+}
+
+/* ==========================
+   FILTER AREA
+========================== */
+
+.filter-box {
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.filter-box label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+/* ==========================
+   FORM
+========================== */
+
+.form-control,
+.form-select {
+    border-radius: 8px;
+}
+
+.form-label {
+    font-weight: 600;
+}
+
+/* ==========================
+   BUTTON
+========================== */
+
+.btn {
+    border-radius: 8px;
+}
+
+.btn-action {
+    margin-right: 5px;
+}
+
+/* ==========================
+   MODAL
+========================== */
+
+.modal-backdrop-custom {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    background: rgba(0,0,0,.5);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 9999;
+}
+
+.custom-modal {
+    width: 500px;
+    max-width: 95%;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0,0,0,.2);
+}
+
+/* ==========================
+   TRACKING
+========================== */
+
+.timeline {
+    border-left: 4px solid #0d6efd;
+    margin-left: 20px;
+    padding-left: 20px;
+}
+
+.timeline-item {
+    margin-bottom: 15px;
+}
+
+.timeline-time {
+    font-size: 13px;
+    color: #6c757d;
+}
+
+.timeline-desc {
+    font-weight: 500;
+}
+
+/* ==========================
+   PACKAGE INFO
+========================== */
+
+.package-box {
+    background: #eef6ff;
+    border-left: 5px solid #0d6efd;
+    padding: 12px;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+/* ==========================
+   STOCK ALERT
+========================== */
+
+.alert-stock {
+    background: #fff3cd;
+    border: 1px solid #ffe69c;
+    color: #664d03;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+/* ==========================
+   EMPTY DATA
+========================== */
+
+.empty-data {
+    text-align: center;
+    padding: 30px;
+    color: #6c757d;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media (max-width: 768px) {
+
+    .custom-modal {
+        width: 95%;
+    }
+
+    .table-responsive {
+        overflow-x: auto;
+    }
+
+}
